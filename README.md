@@ -4,7 +4,7 @@
 
 Design before you prompt. ThinkFirst is a reusable planning workflow that keeps project decisions, implementation rules, and stage prompts in one place.
 
-## Use with a project
+## Use with a project.
 
 1. Copy `AGENTS.md`, `docs/`, and `prompts/` into the project. Keep the project's existing `README.md`.
 2. Fill in the project idea, skill level, and constraints in `prompts/00-master.md`.
